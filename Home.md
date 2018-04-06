@@ -14,7 +14,7 @@ Install redis stable version
 cd deps; make hiredis lua jemalloc linenoise
  
 Make in top most directory
-// e026459 had to issue a [ sudo make install ]
+//  had to issue a [ sudo make install ]
 
 // pw rjb4wnp2 //
  
